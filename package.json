@@ -61,7 +61,7 @@
     "remark-github-blockquote-alert": "^2.1.1",
     "remark-math": "^6.0.0",
     "remark-rehype": "^11.1.2",
-    "shiki": "^4.6.0",
+    "shiki": "^4.6.1",
     "typescript": "6.0.3"
   },
   "devDependencies": {
