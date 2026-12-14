@@ -8,11 +8,7 @@ import type { ContentItem } from "../api/types"
 // - 公開中の記事を予約すると status は published のまま scheduledAt が付く (変更の予約)
 
 export type PostState =
-  | "draft"
-  | "scheduled"
-  | "published"
-  | "changed"
-  | "changed_scheduled"
+  "draft" | "scheduled" | "published" | "changed" | "changed_scheduled"
 
 type StateSource = Pick<
   ContentItem,
