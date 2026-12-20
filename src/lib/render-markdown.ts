@@ -17,10 +17,12 @@ import { rehypeHeadingAnchors } from "../../lib/rehype-heading-anchors"
 import { rehypeRichEmbeds } from "../../lib/rehype-rich-embeds"
 import atomOneDarkJson from "../../themes/atom-one-dark.json"
 
+// ThemeRegistrationRaw は TextMate 形式なので、トークンの色は settings に入れる。
+// 空の settings を渡すと shiki は tokenColors を使わず、全部が既定色 1 色になる
 const atomOneDark = {
   ...atomOneDarkJson,
   type: "dark",
-  settings: [],
+  settings: atomOneDarkJson.tokenColors,
 } as ThemeRegistrationRaw
 
 const enableLineNumbers = () => (tree: Root) => {
