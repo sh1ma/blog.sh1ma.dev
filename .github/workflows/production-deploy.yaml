@@ -8,6 +8,11 @@ on:
 env:
   CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_TOKEN }}
   CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+  # wrangler.jsonc / cloudflare.config.ts の本番 D1 (blog-emdash)
+  D1_DATABASE_ID: 416f10ff-1fde-44eb-ab0d-121f3a5612a9
+  # emdash migrate が非対話で流すときに要る、対象 D1 の指紋 (sha256 of {"kind":"d1","identity":[account, db]})。
+  # 別の DB に向いていたら止まる
+  EMDASH_PROD_D1_FINGERPRINT: ${{ vars.EMDASH_PROD_D1_FINGERPRINT }}
 
 jobs:
   production-deploy:
@@ -36,8 +41,37 @@ jobs:
       - name: Build
         run: pnpm build
 
+      # EmDash の更新で増えたマイグレーションは、デプロイの前に本番 D1 へ流す。
+      # 流す前に D1 の Time Travel のブックマークを記録しておき、失敗したら戻し方を出す。
+      # 消す系（列・テーブルの削除など）のマイグレーションが来ていないかは、Renovate の週次対応で中身を読んで確かめる
+      - name: Record production D1 bookmark
+        id: bookmark
+        run: |
+          bookmark=$(pnpm exec cf d1 time-travel get-bookmark "$D1_DATABASE_ID" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).bookmark))')
+          test -n "$bookmark"
+          echo "bookmark=$bookmark" >> "$GITHUB_OUTPUT"
+          echo "本番 D1 のマイグレーション前のブックマーク: \`$bookmark\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Apply EmDash migrations to production D1
+        run: |
+          pnpm exec emdash migrate --status --wrangler-config wrangler.jsonc --account-id "$CLOUDFLARE_ACCOUNT_ID"
+          pnpm exec emdash migrate --wrangler-config wrangler.jsonc --account-id "$CLOUDFLARE_ACCOUNT_ID" --expected-target-fingerprint "$EMDASH_PROD_D1_FINGERPRINT"
+
       - name: Check EmDash migrations on production D1
         run: pnpm exec emdash migrate --check --wrangler-config wrangler.jsonc --account-id "$CLOUDFLARE_ACCOUNT_ID"
 
       - name: Deploy to production
         run: pnpm exec cf deploy --prebuilt --mode production
+
+      - name: How to roll back D1
+        if: failure() && steps.bookmark.outputs.bookmark != ''
+        env:
+          BOOKMARK: ${{ steps.bookmark.outputs.bookmark }}
+        run: |
+          {
+            echo "### 失敗しました。本番 D1 をマイグレーション前に戻すには"
+            echo '```'
+            echo "cf d1 time-travel restore $D1_DATABASE_ID --bookmark $BOOKMARK"
+            echo '```'
+            echo "Worker は前の版のまま動いています。マイグレーションが「足す」ものだけなら、戻さずに原因を直して出し直すのが先です。"
+          } >> "$GITHUB_STEP_SUMMARY"
