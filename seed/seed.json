@@ -79,7 +79,6 @@
         "data": {
           "title": "ブログを始めました",
           "description": "",
-          "thumbnail": "",
           "published_date": "2023-11-09",
           "priority": 0,
           "tags": [],
@@ -94,7 +93,6 @@
         "data": {
           "title": "Cloudflareで管理しているドメインをvercelで使おうとするとリダイレクトループが発生する",
           "description": "",
-          "thumbnail": "",
           "published_date": "2023-11-10",
           "priority": 0,
           "tags": [],
@@ -109,7 +107,6 @@
         "data": {
           "title": "Cloudflare WorkersでWASIが使えるらしいので試した",
           "description": "",
-          "thumbnail": "",
           "published_date": "2023-11-17",
           "priority": 0,
           "tags": [],
@@ -124,7 +121,6 @@
         "data": {
           "title": "あけましておめでとうございます",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-01-01",
           "priority": 0,
           "tags": [],
@@ -139,7 +135,6 @@
         "data": {
           "title": "asdf, direnvをやめてmiseに移行する",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-01-08",
           "priority": 0,
           "tags": [],
@@ -154,7 +149,6 @@
         "data": {
           "title": "iTerm2でOption+矢印キーを使って単語移動を出来るようにする",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-01-28",
           "priority": 0,
           "tags": [],
@@ -169,7 +163,6 @@
         "data": {
           "title": "合宿免許に参加した",
           "description": "",
-          "thumbnail": "",
           "published_date": "2023-02-25",
           "priority": 0,
           "tags": [],
@@ -184,7 +177,6 @@
         "data": {
           "title": "普通自動車免許を取得した",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-02-29",
           "priority": 0,
           "tags": [],
@@ -199,7 +191,6 @@
         "data": {
           "title": "死にたい気持ちの今",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-04-30",
           "priority": 0,
           "tags": [],
@@ -214,7 +205,6 @@
         "data": {
           "title": "ブログのホスティングをVercelからCloudflare Pagesに移した ContentLayer編",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-06-09",
           "priority": 0,
           "tags": [],
@@ -229,7 +219,6 @@
         "data": {
           "title": "ProxmoxのVMにRTX3060をGPUパススルー",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-07-25",
           "priority": 20240725,
           "tags": [],
@@ -244,7 +233,6 @@
         "data": {
           "title": "『コンビニ人間』を読んだ",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-07-31",
           "priority": 0,
           "tags": [],
@@ -259,7 +247,6 @@
         "data": {
           "title": "ProxmoxのVMにOllama + OpenWebUIを入れた",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-07-31",
           "priority": 0,
           "tags": [],
@@ -274,7 +261,6 @@
         "data": {
           "title": "名古屋いった話",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-08-31",
           "priority": 0,
           "tags": [],
@@ -289,7 +275,6 @@
         "data": {
           "title": "20241026 雑記",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-10-26",
           "priority": 0,
           "tags": [],
@@ -304,7 +289,6 @@
         "data": {
           "title": "Cloudflare Accessを使ってDiscordサーバーに入っている人のみにWebサイトを公開する",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-11-17",
           "priority": 0,
           "tags": [],
@@ -319,7 +303,6 @@
         "data": {
           "title": "ESP32とOpenHaystackを使ってAirTagを自作してみる",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-12-22",
           "priority": 0,
           "tags": [],
@@ -334,7 +317,6 @@
         "data": {
           "title": "nRF52832を使って偽AirTagを作る",
           "description": "",
-          "thumbnail": "",
           "published_date": "2025-01-03",
           "priority": 0,
           "tags": [],
@@ -349,7 +331,6 @@
         "data": {
           "title": "Mobian（Debian）でTOUGHPADのA1/A2ボタンを動くようにした",
           "description": "",
-          "thumbnail": "",
           "published_date": "2025-05-10",
           "priority": 0,
           "tags": [],
@@ -364,7 +345,6 @@
         "data": {
           "title": "Cloudflare Workers Containers に k3s を載せてみた",
           "description": "Firecracker microVM 1 台の中に k3s single-node クラスタを詰め込み、Worker を薄い gateway として前段に置く構成の技術解説。",
-          "thumbnail": "",
           "published_date": "2026-07-05",
           "priority": 0,
           "tags": ["Cloudflare", "Kubernetes", "k3s", "Cloudflare Workers"],
@@ -379,7 +359,6 @@
         "data": {
           "title": "Cloudflareに独自ドメインのメールクライアントを構築した",
           "description": "Cloudflare公式OSSの agentic-inbox を使って、独自ドメインでメールを送受信できるセルフホストなメールクライアントを Cloudflare Workers 上に構築してみたレポート。",
-          "thumbnail": "",
           "published_date": "2026-07-06",
           "priority": 2,
           "tags": ["Cloudflare", "Workers", "Email Routing", "OSS"],
@@ -394,7 +373,6 @@
         "data": {
           "title": "mise + age で環境変数を暗号化する",
           "description": "mise が experimental で持っている age 暗号化機能で環境変数を扱ってみた話。実運用では x25519 の鍵ファイルより SSH 公開鍵を recipient にしたほうが楽。",
-          "thumbnail": "",
           "published_date": "2026-07-06",
           "priority": 0,
           "tags": ["mise", "age", "セキュリティ"],
@@ -409,7 +387,6 @@
         "data": {
           "title": "Cloudflare R2をMacOSのFinderから見られるようにしてみた",
           "description": "Rclone の nfsmount で Cloudflare R2 バケットを macOS の Finder から読み書きできるようにした話。macFUSE 不要でセットアップできる。",
-          "thumbnail": "",
           "published_date": "2026-07-10",
           "priority": 1,
           "tags": ["Cloudflare", "R2", "Rclone"],
@@ -424,7 +401,6 @@
         "data": {
           "title": "Cloudflare Containersを使ってGitHub Self-hosted runnersを立ててみた",
           "description": "Cloudflare Containers 上に GitHub Actions のエフェメラル self-hosted runner を webhook 駆動で立てて、実測とともに GitHub-hosted runner との料金比較をしてみた。",
-          "thumbnail": "",
           "published_date": "2026-07-20",
           "priority": 1,
           "tags": ["Cloudflare", "Cloudflare Containers", "GitHub Actions"],
@@ -439,7 +415,6 @@
         "data": {
           "title": "I Started a Blog",
           "description": "",
-          "thumbnail": "",
           "published_date": "2023-11-09",
           "priority": 0,
           "tags": [],
@@ -455,7 +430,6 @@
         "data": {
           "title": "Pointing a Cloudflare-Managed Domain at Vercel Causes a Redirect Loop",
           "description": "",
-          "thumbnail": "",
           "published_date": "2023-11-10",
           "priority": 0,
           "tags": [],
@@ -471,7 +445,6 @@
         "data": {
           "title": "Trying out WASI on Cloudflare Workers",
           "description": "",
-          "thumbnail": "",
           "published_date": "2023-11-17",
           "priority": 0,
           "tags": [],
@@ -487,7 +460,6 @@
         "data": {
           "title": "Happy New Year",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-01-01",
           "priority": 0,
           "tags": [],
@@ -503,7 +475,6 @@
         "data": {
           "title": "Moving from asdf and direnv to mise",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-01-08",
           "priority": 0,
           "tags": [],
@@ -519,7 +490,6 @@
         "data": {
           "title": "Enabling Word-wise Cursor Movement in iTerm2 with Option + Arrow Keys",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-01-28",
           "priority": 0,
           "tags": [],
@@ -535,7 +505,6 @@
         "data": {
           "title": "I Went to a Driving School Camp",
           "description": "",
-          "thumbnail": "",
           "published_date": "2023-02-25",
           "priority": 0,
           "tags": [],
@@ -551,7 +520,6 @@
         "data": {
           "title": "I got my regular driver's license",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-02-29",
           "priority": 0,
           "tags": [],
@@ -567,7 +535,6 @@
         "data": {
           "title": "Where I Am Now with Wanting to Die",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-04-30",
           "priority": 0,
           "tags": [],
@@ -583,7 +550,6 @@
         "data": {
           "title": "Moving the Blog from Vercel to Cloudflare Pages: the Contentlayer Part",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-06-09",
           "priority": 0,
           "tags": [],
@@ -599,7 +565,6 @@
         "data": {
           "title": "Passing an RTX 3060 through to a Proxmox VM",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-07-25",
           "priority": 20240725,
           "tags": [],
@@ -615,7 +580,6 @@
         "data": {
           "title": "I Read Convenience Store Woman",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-07-31",
           "priority": 0,
           "tags": [],
@@ -631,7 +595,6 @@
         "data": {
           "title": "Running Ollama + Open WebUI on a Proxmox VM",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-07-31",
           "priority": 0,
           "tags": [],
@@ -647,7 +610,6 @@
         "data": {
           "title": "The Time I Went to Nagoya",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-08-31",
           "priority": 0,
           "tags": [],
@@ -663,7 +625,6 @@
         "data": {
           "title": "20241026 Notes",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-10-26",
           "priority": 0,
           "tags": [],
@@ -679,7 +640,6 @@
         "data": {
           "title": "Restricting a Website to Members of a Discord Server with Cloudflare Access",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-11-17",
           "priority": 0,
           "tags": [],
@@ -695,7 +655,6 @@
         "data": {
           "title": "Building a DIY AirTag with ESP32 and OpenHaystack",
           "description": "",
-          "thumbnail": "",
           "published_date": "2024-12-22",
           "priority": 0,
           "tags": [],
@@ -711,7 +670,6 @@
         "data": {
           "title": "Building a Fake AirTag with an nRF52832",
           "description": "",
-          "thumbnail": "",
           "published_date": "2025-01-03",
           "priority": 0,
           "tags": [],
@@ -727,7 +685,6 @@
         "data": {
           "title": "Making the TOUGHPAD A1/A2 Buttons Work on Mobian (Debian)",
           "description": "",
-          "thumbnail": "",
           "published_date": "2025-05-10",
           "priority": 0,
           "tags": [],
@@ -743,7 +700,6 @@
         "data": {
           "title": "Running k3s on Cloudflare Workers Containers",
           "description": "A walkthrough of stuffing a single-node k3s cluster into one Firecracker microVM and putting a Worker in front as a thin gateway.",
-          "thumbnail": "",
           "published_date": "2026-07-05",
           "priority": 0,
           "tags": ["Cloudflare", "Kubernetes", "k3s", "Cloudflare Workers"],
@@ -759,7 +715,6 @@
         "data": {
           "title": "Running a Custom-Domain Email Client on Cloudflare",
           "description": "A hands-on report on standing up a self-hosted, custom-domain email client on Cloudflare Workers using Cloudflare's official agentic-inbox OSS project.",
-          "thumbnail": "",
           "published_date": "2026-07-06",
           "priority": 2,
           "tags": ["Cloudflare", "Workers", "Email Routing", "OSS"],
@@ -775,7 +730,6 @@
         "data": {
           "title": "Encrypting environment variables with mise + age",
           "description": "Notes on trying out mise's experimental age-based encryption for environment variables. In practice, using an SSH public key as the recipient is easier than managing an x25519 key file.",
-          "thumbnail": "",
           "published_date": "2026-07-06",
           "priority": 0,
           "tags": ["mise", "age", "Security"],
@@ -791,7 +745,6 @@
         "data": {
           "title": "Mounting Cloudflare R2 into macOS Finder",
           "description": "How I got a Cloudflare R2 bucket to show up in macOS Finder using Rclone's nfsmount, with no macFUSE required.",
-          "thumbnail": "",
           "published_date": "2026-07-10",
           "priority": 1,
           "tags": ["Cloudflare", "R2", "Rclone"],
@@ -807,7 +760,6 @@
         "data": {
           "title": "Running GitHub Self-hosted Runners on Cloudflare Containers",
           "description": "I set up ephemeral GitHub Actions self-hosted runners on Cloudflare Containers, driven by webhooks, and compared the cost against GitHub-hosted runners with real measurements.",
-          "thumbnail": "",
           "published_date": "2026-07-20",
           "priority": 1,
           "tags": ["Cloudflare", "Cloudflare Containers", "GitHub Actions"],
