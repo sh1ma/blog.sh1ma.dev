@@ -51,7 +51,8 @@ async function readPosts(locale) {
       data: {
         title: metadata.title,
         description: metadata.description ?? "",
-        thumbnail: metadata.thumbnail ?? "",
+        // url フィールドは空文字を受け付けない (EmDash 1.8 の seed 検証)。未設定は省いて null にする
+        ...(metadata.thumbnail ? { thumbnail: metadata.thumbnail } : {}),
         published_date: metadata.publishedAt,
         priority,
         tags: metadata.tags ?? [],
