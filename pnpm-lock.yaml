@@ -20,7 +20,7 @@ importers:
         version: 7.1.13(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(astro@7.5.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       '@emdash-cms/cloudflare':
         specifier: ^1.8.0
-        version: 1.8.0(61c3755c6cfeb39833059ad9b726dd9e)
+        version: 1.8.0(547226c458c7bafe55c64477b75f8a0b)
       '@tailwindcss/typography':
         specifier: ^0.5.20
         version: 0.5.20(tailwindcss@4.3.5)
@@ -122,8 +122,8 @@ importers:
         specifier: 1.0.5
         version: 1.0.5
       '@cloudflare/workers-types':
-        specifier: ^5.20261223.1
-        version: 5.20261223.1
+        specifier: ^5.20261229.1
+        version: 5.20261229.1
       '@playwright/test':
         specifier: ^1.66.1
         version: 1.66.1
@@ -697,8 +697,8 @@ packages:
   '@cloudflare/workers-types@5.20261208.1':
     resolution: {integrity: sha512-ydbxtJZ76JPAYAOsziih9KRqm3V+e7/qdKwPu7hl3yaEbINqwM+QzdzT9Y1o5hhEgUEZANtF2BjCYrFJCZt38w==}
 
-  '@cloudflare/workers-types@5.20261223.1':
-    resolution: {integrity: sha512-PEjuRkN/BvRDV2Wi56s2LQLjmQplNfApEa9eA27NLV+Nk5NGjSpoharpasnc16Dxs7TesTsu+fsN3FOqXdGiHA==}
+  '@cloudflare/workers-types@5.20261229.1':
+    resolution: {integrity: sha512-cr1P8So1O2AZSr9nE2irIZgtwXjvlip3Y4KSg9uy44qbKgmWRjNrtkZb5t1Z3jzIrSmiJIhUfbSgd3k+fgQuHA==}
 
   '@cloudflare/workers-utils@0.64.0':
     resolution: {integrity: sha512-zTdNDrMpMIjDNU1dAT82/oiPbzdZEQLCQ4cW2FahzfPu0TeyjDRvbfk633MCqcu4W+LOAMYixLQv6fzbEzQJAg==}
@@ -5326,7 +5326,7 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261208.1': {}
 
-  '@cloudflare/workers-types@5.20261223.1': {}
+  '@cloudflare/workers-types@5.20261229.1': {}
 
   '@cloudflare/workers-utils@0.64.0(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))':
     dependencies:
@@ -5558,11 +5558,11 @@ snapshots:
       - date-fns
       - zod
 
-  '@emdash-cms/cloudflare@1.8.0(61c3755c6cfeb39833059ad9b726dd9e)':
+  '@emdash-cms/cloudflare@1.8.0(547226c458c7bafe55c64477b75f8a0b)':
     dependencies:
       '@astrojs/cloudflare': 14.4.11(@types/node@26.6.12)(astro@7.5.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261208.1)(wrangler@4.173.1(@types/node@26.6.12)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))))(yaml@2.9.1)
       '@cloudflare/ai-search-snippet': 0.0.42
-      '@cloudflare/workers-types': 5.20261223.1
+      '@cloudflare/workers-types': 5.20261229.1
       astro: 7.5.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       emdash: 1.8.0(@astrojs/react@7.1.13(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(astro@7.5.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/identity@2.0.2(@atcute/lexicons@2.1.1)(typescript@6.0.3))(@date-fns/tz@1.5.0)(@floating-ui/dom@1.8.0)(@tiptap/extensions@3.32.0(@tiptap/core@3.32.0(@tiptap/pm@3.32.0))(@tiptap/pm@3.32.0))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(astro@7.5.8(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(date-fns@4.4.0)(echarts@6.1.0)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
       jose: 6.3.1
