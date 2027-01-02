@@ -67,8 +67,8 @@ importers:
         specifier: ^6.0.0
         version: 6.0.0
       katex:
-        specifier: ^0.19.6
-        version: 0.19.6
+        specifier: ^0.19.8
+        version: 0.19.8
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -3255,8 +3255,8 @@ packages:
     resolution: {integrity: sha512-Eeo8Ys1doU1z+x8AZsPpQu+p/QcZBI5PeOo7QGQdy2x2m0MU/hYagBbGOmXwr5KVbEfVuWv9LpnQWeehogurjg==}
     hasBin: true
 
-  katex@0.19.6:
-    resolution: {integrity: sha512-qGzJuAhb7s45cptNaUWwvDN2gPbsYpCcC5TfJDQGtPPCu4JJAAu15ajiBQUGbSODpgu1ZjDDPJoUEVtAONPdCw==}
+  katex@0.19.8:
+    resolution: {integrity: sha512-LxT5l41WxAVoEok9I95H12lVeGjuij85b074nPZBCSM4oHrRjPI/XELAq6PcjaAIIYPcl1skt9IvHSHxsUuh8A==}
     hasBin: true
 
   kleur@4.1.5:
@@ -7974,7 +7974,7 @@ snapshots:
     dependencies:
       commander: 8.3.0
 
-  katex@0.19.6:
+  katex@0.19.8:
     dependencies:
       commander: 15.1.0
 
